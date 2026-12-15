@@ -2,7 +2,7 @@
 
 Conventions for keeping this site consistent as it grows. Follow these whenever you add a section, card, or component.
 
-> The site holds several designs under `src/designs/` (see the README). Section 1 applies to all of them. Sections 2 to 8 describe the **classic** design, whose files are `src/designs/classic/App.jsx` and `styles.css`; `preview.html` mirrors classic only. The **ledger** design keeps its tokens at the top of `src/designs/ledger/styles.css`: a 4px spacing grid, one accent, weights 400 to 600, no glows or gradients, and the date tab (`.tab`) used only on roles and projects.
+> The site holds several designs under `src/designs/` (see `DEVELOPMENT.md`). Section 1 applies to all of them. Sections 2 to 8 describe the **classic** design, whose files are `src/designs/classic/App.jsx` and `styles.css`; `preview.html` mirrors classic only. The **ledger** design keeps its tokens at the top of `src/designs/ledger/styles.css`: a 4px spacing grid, one accent, weights 400 to 600, no glows or gradients, and the date tab (`.tab`) used only on roles and projects.
 
 ## 1. Source of truth
 
