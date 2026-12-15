@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import './styles.css'
 import {
   profile,
   stats,
@@ -10,7 +11,7 @@ import {
   testimonials,
   certifications,
   education,
-} from './data.js'
+} from '../../data.js'
 
 function Nav() {
   const [open, setOpen] = useState(false)

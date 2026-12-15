@@ -20,16 +20,34 @@ The `dist/` folder is fully static — drop it on any host (GitHub Pages, Netlif
 
 ## Editing content
 
-All text lives in `src/data.js` — profile, stats, experience, skills, projects, certifications, education. Edit that file and the whole site updates. No component changes needed for routine updates.
+All shared text lives in `src/data.js` — profile, stats, experience, skills, projects, certifications, education. Edit that file and every design updates.
+
+## Designs
+
+The site can hold several designs and show one at a time.
+
+- **Switch the live design:** change `activeDesign` in `src/site.config.js`, then push.
+- **Preview any design without switching:** add `?design=<name>` to the URL, for example `?design=classic`.
+- **Add a design:** create `src/designs/<name>/App.jsx` (it imports its own `styles.css` and reads `src/data.js`), then register it in `src/designs/index.js`.
+
+| Design | Look |
+| --- | --- |
+| `ledger` | Ledger-paper neutrals, blue ink accent, IBM Plex. Follows the visitor's light or dark setting. |
+| `classic` | The original dark developer theme. |
+
+Wording that belongs to one design only (its headline, for example) sits in that design's folder, such as `src/designs/ledger/copy.js`.
 
 ## Structure
 
 ```
-index.html          # entry HTML + fonts
+index.html              # entry HTML
 src/
-  main.jsx          # React mount
-  App.jsx           # all sections (Nav, Hero, About, Experience, Skills, Projects, Contact)
-  data.js           # ← edit your content here
-  styles.css        # dark developer theme
-vite.config.js      # base: './' so it works on any host
+  main.jsx              # loads the active design
+  site.config.js        # ← which design is live
+  data.js               # ← edit your content here
+  designs/
+    index.js            # list of designs
+    classic/            # App.jsx + styles.css
+    ledger/             # App.jsx + styles.css + copy.js
+vite.config.js          # base: './' so it works on any host
 ```
