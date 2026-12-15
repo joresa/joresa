@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# Personal documents — keep out of the public repo
+*.docx
